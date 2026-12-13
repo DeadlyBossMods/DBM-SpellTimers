@@ -1,4 +1,5 @@
 ## AllowLoadGameType: vanilla, tbc, wrath, cata, mists
+## ExcludeLoadGameType: mainline
 ## Interface: 11509, 20504, 30405, 38002, 40402, 50504
 ## Category: DBM
 
