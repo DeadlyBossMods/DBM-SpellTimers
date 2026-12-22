@@ -3,12 +3,12 @@ if GetLocale() ~= "ruRU" then
 end
 local L = DBM_SpellsUsed_Translations
 
-L.TabCategory_SpellsUsed	= "Таймеры заклинаний"
+L.TabCategory_SpellsUsed	= "Восстановление заклинаний"
 L.AreaGeneral 				= "Общие настройки"
 L.Enabled 					= "Включить таймеры восстановления"
 L.ShowLocalMessage	 		= "Локальное сообщение при применении заклинания"
-L.OnlyFromRaid				= "Таймеры только от участников группы"
-L.EnableInPVP				= "Таймеры на полях боя и аренах"
+L.OnlyFromRaid				= "Время восстановления только от участников группы"
+L.EnableInPVP				= "Время восстановления на полях боя и аренах"
 L.EnablePortals				= "Длительность порталов"
 L.DisableEncounter			= "Отключать во время боя"
 L.Reset						= "Сбросить настройки"
